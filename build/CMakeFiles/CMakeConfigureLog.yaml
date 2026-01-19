@@ -1,0 +1,454 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineSystem.cmake:204 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Windows - 10.0.22621 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" failed.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      1
+      适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+      生成启动时间为 2026/1/12/周一 16:20:45。
+      
+      节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+        正在创建目录“Debug\\CompilerIdC.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        正在对“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”执行 Touch 任务。
+      ClCompile:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        TRACKER : 错误 TRK0002: 未能执行命令: “D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE @C:\\Users\\Administrator\\AppData\\Local\\Temp\\MSBuildTemp\\tmp0fe801d4bbf444f2ab20e1918b56fe71.rsp”。应用程序无法启动，因为应用程序的并行配置不正确。有关详细信息，请参阅应用程序事件日志，或使用命令行 sxstrace.exe 工具。
+        
+        
+      D:\\vs2022\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(1151,5): error MSB6006: “link.exe”已退出，代码为 2。 [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj]
+      已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)的操作 - 失败。
+      
+      生成失败。
+      
+      “C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标) (1) ->
+      (Link 目标) -> 
+        D:\\vs2022\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(1151,5): error MSB6006: “link.exe”已退出，代码为 2。 [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj]
+      
+          0 个警告
+          1 个错误
+      
+      已用时间 00:00:12.97
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+      生成启动时间为 2026/1/12/周一 16:20:59。
+      
+      节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+        正在创建目录“Debug\\CompilerIdC.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        正在对“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”执行 Touch 任务。
+      ClCompile:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdC.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdC\\CompilerIdC.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:01.65
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/3.26.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+      生成启动时间为 2026/1/12/周一 16:21:02。
+      
+      节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)。
+      PrepareForBuild:
+        正在创建目录“Debug\\”。
+        已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+        正在创建目录“Debug\\CompilerIdCXX.tlog\\”。
+      InitializeBuildStatus:
+        正在创建“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+        正在对“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”执行 Touch 任务。
+      ClCompile:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        正在删除文件“Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild”。
+        正在对“Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate”执行 Touch 任务。
+      已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\3.26.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj”(默认目标)的操作。
+      
+      已成功生成。
+          0 个警告
+          0 个错误
+      
+      已用时间 00:00:01.62
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/3.26.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-43vxtz"
+      binary: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-43vxtz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-43vxtz
+        
+        Run Build Command(s):D:/vs2022/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_8fe6c.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n && 适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+        生成启动时间为 2026/1/12/周一 16:21:05。
+        
+        节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-43vxtz\\cmTC_8fe6c.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_8fe6c.dir\\Debug\\”。
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-43vxtz\\Debug\\”。
+          正在创建目录“cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8fe6c.dir\\Debug\\\\" /Fd"cmTC_8fe6c.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\Program Files\\CMake\\share\\cmake-3.26\\Modules\\CMakeCCompilerABI.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.39.33522 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_8fe6c.dir\\Debug\\\\" /Fd"cmTC_8fe6c.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "D:\\Program Files\\CMake\\share\\cmake-3.26\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-43vxtz\\Debug\\cmTC_8fe6c.exe" /INCREMENTAL /ILK:"cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-43vxtz/Debug/cmTC_8fe6c.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-43vxtz/Debug/cmTC_8fe6c.lib" /MACHINE:X64  /machine:x64 cmTC_8fe6c.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_8fe6c.vcxproj -> C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-43vxtz\\Debug\\cmTC_8fe6c.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_8fe6c.dir\\Debug\\cmTC_8fe6c.tlog\\cmTC_8fe6c.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-43vxtz\\cmTC_8fe6c.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:01.47
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeDetermineCompilerABI.cmake:57 (try_compile)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-thlpf3"
+      binary: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-thlpf3"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-thlpf3
+        
+        Run Build Command(s):D:/vs2022/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_811ac.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n && 适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+        生成启动时间为 2026/1/12/周一 16:21:07。
+        
+        节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-thlpf3\\cmTC_811ac.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_811ac.dir\\Debug\\”。
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-thlpf3\\Debug\\”。
+          正在创建目录“cmTC_811ac.dir\\Debug\\cmTC_811ac.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_811ac.dir\\Debug\\cmTC_811ac.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_811ac.dir\\Debug\\cmTC_811ac.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_811ac.dir\\Debug\\\\" /Fd"cmTC_811ac.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Program Files\\CMake\\share\\cmake-3.26\\Modules\\CMakeCXXCompilerABI.cpp"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.39.33522 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /GR /Fo"cmTC_811ac.dir\\Debug\\\\" /Fd"cmTC_811ac.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "D:\\Program Files\\CMake\\share\\cmake-3.26\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-thlpf3\\Debug\\cmTC_811ac.exe" /INCREMENTAL /ILK:"cmTC_811ac.dir\\Debug\\cmTC_811ac.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-thlpf3/Debug/cmTC_811ac.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-thlpf3/Debug/cmTC_811ac.lib" /MACHINE:X64  /machine:x64 cmTC_811ac.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_811ac.vcxproj -> C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-thlpf3\\Debug\\cmTC_811ac.exe
+        FinalizeBuildStatus:
+          正在删除文件“cmTC_811ac.dir\\Debug\\cmTC_811ac.tlog\\unsuccessfulbuild”。
+          正在对“cmTC_811ac.dir\\Debug\\cmTC_811ac.tlog\\cmTC_811ac.lastbuildstate”执行 Touch 任务。
+        已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-thlpf3\\cmTC_811ac.vcxproj”(默认目标)的操作。
+        
+        已成功生成。
+            0 个警告
+            0 个错误
+        
+        已用时间 00:00:01.60
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CheckCSourceCompiles.cmake:76 (cmake_check_source_compiles)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindBoost.cmake:2128 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:122 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:632 (find_boost)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:844 (find_external_library)"
+      - "CMakeLists.txt:28 (find_package)"
+    directories:
+      source: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-zuqmev"
+      binary: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-zuqmev"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-zuqmev
+        
+        Run Build Command(s):D:/vs2022/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_c98fb.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n && 适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+        生成启动时间为 2026/1/12/周一 16:21:10。
+        
+        节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\cmTC_c98fb.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_c98fb.dir\\Debug\\”。
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\Debug\\”。
+          正在创建目录“cmTC_c98fb.dir\\Debug\\cmTC_c98fb.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_c98fb.dir\\Debug\\cmTC_c98fb.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_c98fb.dir\\Debug\\cmTC_c98fb.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c98fb.dir\\Debug\\\\" /Fd"cmTC_c98fb.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\src.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.39.33522 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c98fb.dir\\Debug\\\\" /Fd"cmTC_c98fb.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\src.c"
+          src.c
+        C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\src.c(1,10): error C1083: 无法打开包括文件: “pthread.h”: No such file or directory [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\cmTC_c98fb.vcxproj]
+        已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\cmTC_c98fb.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\cmTC_c98fb.vcxproj”(默认目标) (1) ->
+        (ClCompile 目标) -> 
+          C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\src.c(1,10): error C1083: 无法打开包括文件: “pthread.h”: No such file or directory [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-zuqmev\\cmTC_c98fb.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:01.46
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CheckLibraryExists.cmake:71 (try_compile)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindBoost.cmake:2128 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:122 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:632 (find_boost)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:844 (find_external_library)"
+      - "CMakeLists.txt:28 (find_package)"
+    directories:
+      source: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-ai77nj"
+      binary: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-ai77nj"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-ai77nj
+        
+        Run Build Command(s):D:/vs2022/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_1c92f.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n && 适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+        生成启动时间为 2026/1/12/周一 16:21:13。
+        
+        节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\cmTC_1c92f.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_1c92f.dir\\Debug\\”。
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\Debug\\”。
+          正在创建目录“cmTC_1c92f.dir\\Debug\\cmTC_1c92f.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_1c92f.dir\\Debug\\cmTC_1c92f.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_1c92f.dir\\Debug\\cmTC_1c92f.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_1c92f.dir\\Debug\\\\" /Fd"cmTC_1c92f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\CheckFunctionExists.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.39.33522 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_1c92f.dir\\Debug\\\\" /Fd"cmTC_1c92f.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\Debug\\cmTC_1c92f.exe" /INCREMENTAL /ILK:"cmTC_1c92f.dir\\Debug\\cmTC_1c92f.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-ai77nj/Debug/cmTC_1c92f.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-ai77nj/Debug/cmTC_1c92f.lib" /MACHINE:X64  /machine:x64 cmTC_1c92f.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 无法打开文件“pthreads.lib” [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\cmTC_1c92f.vcxproj]
+        已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\cmTC_1c92f.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\cmTC_1c92f.vcxproj”(默认目标) (1) ->
+        (Link 目标) -> 
+          LINK : fatal error LNK1104: 无法打开文件“pthreads.lib” [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-ai77nj\\cmTC_1c92f.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:01.42
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/CheckLibraryExists.cmake:71 (try_compile)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "D:/Program Files/CMake/share/cmake-3.26/Modules/FindBoost.cmake:2128 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:122 (find_package)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:632 (find_boost)"
+      - "D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake:844 (find_external_library)"
+      - "CMakeLists.txt:28 (find_package)"
+    directories:
+      source: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-16nmhu"
+      binary: "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-16nmhu"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-16nmhu
+        
+        Run Build Command(s):D:/vs2022/MSBuild/Current/Bin/amd64/MSBuild.exe cmTC_995d2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n && 适用于 .NET Framework MSBuild 版本 17.9.5+33de0b227
+        生成启动时间为 2026/1/12/周一 16:21:15。
+        
+        节点 1 上的项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\cmTC_995d2.vcxproj”(默认目标)。
+        PrepareForBuild:
+          正在创建目录“cmTC_995d2.dir\\Debug\\”。
+          已启用结构化输出。编译器诊断的格式设置将反映错误层次结构。有关详细信息，请参阅 https://aka.ms/cpp/structured-output。
+          正在创建目录“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\Debug\\”。
+          正在创建目录“cmTC_995d2.dir\\Debug\\cmTC_995d2.tlog\\”。
+        InitializeBuildStatus:
+          正在创建“cmTC_995d2.dir\\Debug\\cmTC_995d2.tlog\\unsuccessfulbuild”，因为已指定“AlwaysCreate”。
+          正在对“cmTC_995d2.dir\\Debug\\cmTC_995d2.tlog\\unsuccessfulbuild”执行 Touch 任务。
+        ClCompile:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_995d2.dir\\Debug\\\\" /Fd"cmTC_995d2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\CheckFunctionExists.c"
+          用于 x64 的 Microsoft (R) C/C++ 优化编译器 19.39.33522 版
+          版权所有(C) Microsoft Corporation。保留所有权利。
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_995d2.dir\\Debug\\\\" /Fd"cmTC_995d2.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          D:\\vs2022\\VC\\Tools\\MSVC\\14.39.33519\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\Debug\\cmTC_995d2.exe" /INCREMENTAL /ILK:"cmTC_995d2.dir\\Debug\\cmTC_995d2.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-16nmhu/Debug/cmTC_995d2.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/CMakeScratch/TryCompile-16nmhu/Debug/cmTC_995d2.lib" /MACHINE:X64  /machine:x64 cmTC_995d2.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 无法打开文件“pthread.lib” [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\cmTC_995d2.vcxproj]
+        已完成生成项目“C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\cmTC_995d2.vcxproj”(默认目标)的操作 - 失败。
+        
+        生成失败。
+        
+        “C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\cmTC_995d2.vcxproj”(默认目标) (1) ->
+        (Link 目标) -> 
+          LINK : fatal error LNK1104: 无法打开文件“pthread.lib” [C:\\Users\\Administrator\\Desktop\\毕业论文\\点云汇总\\GOICP\\Go-ICP\\multiview_robust_goicp\\build\\CMakeFiles\\CMakeScratch\\TryCompile-16nmhu\\cmTC_995d2.vcxproj]
+        
+            0 个警告
+            1 个错误
+        
+        已用时间 00:00:01.41
+        
+      exitCode: 1
+...

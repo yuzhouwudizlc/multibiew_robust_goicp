@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\multiview_robust_goicp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\multiview_main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\core\robust_goicp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\core\jly_3ddt.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\core\matrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\毕业论文\点云汇总\GOICP\Go-ICP\multiview_robust_goicp\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0E7665BC-65CB-3F3B-AB9E-7799F2CDDF0F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

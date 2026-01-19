@@ -1,0 +1,10 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\毕业论文\点云汇总\GOICP\GO-ICP\MULTIVIEW_ROBUST_GOICP\BUILD\CMAKEFILES\B9F19FBDCD9F2DAD330212DEC851B846\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp -BC:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Administrator/Desktop/毕业论文/点云汇总/GOICP/Go-ICP/multiview_robust_goicp/build/MultiviewRobustGoICP.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

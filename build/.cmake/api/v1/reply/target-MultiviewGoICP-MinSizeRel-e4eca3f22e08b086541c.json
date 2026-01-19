@@ -1,0 +1,2120 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "MinSizeRel/MultiviewGoICP.exe"
+		},
+		{
+			"path" : "MinSizeRel/MultiviewGoICP.pdb"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"link_directories",
+			"target_link_libraries",
+			"set_target_properties",
+			"include",
+			"find_package",
+			"find_VTK",
+			"find_external_library",
+			"add_definitions",
+			"set_property",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt",
+			"D:/Program Files/PCL 1.8.1/3rdParty/VTK/lib/cmake/vtk-8.0/VTKTargets.cmake",
+			"D:/Program Files/PCL 1.8.1/3rdParty/VTK/lib/cmake/vtk-8.0/VTKConfig.cmake",
+			"D:/Program Files/PCL 1.8.1/cmake/PCLConfig.cmake",
+			"D:/Program Files/PCL 1.8.1/3rdParty/VTK/lib/cmake/vtk-8.0/UseVTK.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 76,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 91,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 34,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 83,
+				"parent" : 0
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 29,
+				"parent" : 0
+			},
+			{
+				"file" : 3,
+				"parent" : 5
+			},
+			{
+				"command" : 8,
+				"file" : 3,
+				"line" : 841,
+				"parent" : 6
+			},
+			{
+				"command" : 7,
+				"file" : 3,
+				"line" : 652,
+				"parent" : 7
+			},
+			{
+				"command" : 6,
+				"file" : 3,
+				"line" : 497,
+				"parent" : 8
+			},
+			{
+				"file" : 2,
+				"parent" : 9
+			},
+			{
+				"command" : 5,
+				"file" : 2,
+				"line" : 115,
+				"parent" : 10
+			},
+			{
+				"file" : 1,
+				"parent" : 11
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 774,
+				"parent" : 12
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 695,
+				"parent" : 12
+			},
+			{
+				"command" : 4,
+				"file" : 1,
+				"line" : 476,
+				"parent" : 12
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 35,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 37,
+				"parent" : 0
+			},
+			{
+				"command" : 9,
+				"file" : 0,
+				"line" : 19,
+				"parent" : 0
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 667,
+				"parent" : 7
+			},
+			{
+				"file" : 4,
+				"parent" : 19
+			},
+			{
+				"command" : 10,
+				"file" : 4,
+				"line" : 23,
+				"parent" : 20
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 25,
+				"parent" : 0
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 26,
+				"parent" : 0
+			},
+			{
+				"command" : 11,
+				"file" : 4,
+				"line" : 26,
+				"parent" : 20
+			},
+			{
+				"command" : 11,
+				"file" : 0,
+				"line" : 33,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MD /O1 /Ob1 /DNDEBUG -std:c++14     -D__SSSE3__ -D__SSE2__ -D__SSE__"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 16,
+					"define" : "BOOST_ALL_NO_LIB"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_DAVIDSDK"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_DSSDK"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_ENSENSO"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_OPENNI"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_PCAP"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_PNG"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "DISABLE_RSSDK"
+				},
+				{
+					"backtrace" : 16,
+					"define" : "FLANN_STATIC"
+				},
+				{
+					"backtrace" : 17,
+					"define" : "HAVE_PCL"
+				},
+				{
+					"backtrace" : 18,
+					"define" : "_CRT_SECURE_NO_WARNINGS"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "vtkIOExport_AUTOINIT=1(vtkIOExportOpenGL)"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "vtkRenderingContext2D_AUTOINIT=1(vtkRenderingContextOpenGL)"
+				},
+				{
+					"backtrace" : 21,
+					"define" : "vtkRenderingCore_INCLUDE=\"C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/build/CMakeFiles/vtkRenderingCore_AUTOINIT_vtkInteractionStyle_vtkRenderingFreeType_vtkRenderingOpenGL.h\""
+				},
+				{
+					"backtrace" : 21,
+					"define" : "vtkRenderingVolume_AUTOINIT=1(vtkRenderingVolumeOpenGL)"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 22,
+					"path" : "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp"
+				},
+				{
+					"backtrace" : 23,
+					"path" : "C:/Users/Administrator/Desktop/\u6bd5\u4e1a\u8bba\u6587/\u70b9\u4e91\u6c47\u603b/GOICP/Go-ICP/multiview_robust_goicp/core"
+				},
+				{
+					"backtrace" : 24,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/VTK/include/vtk-8.0"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "D:/Program Files/PCL 1.8.1/include/pcl-1.8"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/Eigen/eigen3"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/Boost/include/boost-1_64"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/OpenNI2/Include"
+				},
+				{
+					"backtrace" : 25,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/FLANN/include"
+				},
+				{
+					"backtrace" : 4,
+					"isSystem" : true,
+					"path" : "D:/Program Files/PCL 1.8.1/3rdParty/VTK/include"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					4
+				],
+				"standard" : "14"
+			},
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "MultiviewGoICP::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "bin"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "C:/Program Files/MultiviewRobustGoICP"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "/DWIN32 /D_WINDOWS /W3 /GR /EHsc  /MD /O1 /Ob1 /DNDEBUG",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "/machine:x64  /INCREMENTAL:NO /subsystem:console",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-LIBPATH:D:\\PROGRA~2\\PCL18~1.1\\lib",
+				"role" : "libraryPath"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_system-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_filesystem-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_thread-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_date_time-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_iostreams-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_serialization-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_chrono-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_atomic-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_regex-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_common_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_octree_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\OpenNI2\\Lib\\OpenNI2.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkChartsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtksys-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonDataModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMath-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMisc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonSystem-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonTransforms-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonExecutionModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonComputationalGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersExtraction-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersStatistics-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingFourier-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkalglib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContext2D-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingFreeType-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkfreetype-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkzlib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkDICOMParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkDomainsChemistry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOLegacy-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklz4-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXMLParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexpat-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersAMR-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXML-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkParallelCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersFlowPaths-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeneric-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersHyperTree-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersImaging-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersModeling-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersParallel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersParallelImaging-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersPoints-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersProgrammable-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSMP-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSelection-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersTexture-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersTopology-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersVerdict-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkverdict-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkGeovisCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkmetaio-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkjpeg-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkpng-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtktiff-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisLayout-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionStyle-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionWidgets-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingAnnotation-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingVolume-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkproj4-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOAMR-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5_hl-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOEnSight-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExodus-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexoIIc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkNetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExport-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingGL2PS-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContextOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkgl2ps-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklibharu-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExportOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLabel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOImport-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOInfovis-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklibxml2-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOLSDyna-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOMINC-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOMovie-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkoggtheora-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIONetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtknetcdf_c++-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOPLY-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOParallel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkjsoncpp-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOParallelXML-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOSQL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtksqlite-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOTecplotTable-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOVideo-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingMath-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingMorphological-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingStatistics-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingStencil-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLIC-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLOD-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingVolumeOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsContext2D-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsInfovis-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_io_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_sample_consensus_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_filters_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_features_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\FLANN\\lib\\flann_cpp_s.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_kdtree_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_search_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_registration_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_system-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_filesystem-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_thread-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_date_time-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_iostreams-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_serialization-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_chrono-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_atomic-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\Boost\\lib\\libboost_regex-vc140-mt-1_64.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\OpenNI2\\Lib\\OpenNI2.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\FLANN\\lib\\flann_cpp_s.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkChartsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtksys-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonDataModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMath-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMisc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonSystem-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonTransforms-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonExecutionModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonComputationalGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersExtraction-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersStatistics-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingFourier-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkalglib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContext2D-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingFreeType-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkfreetype-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkzlib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkDICOMParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkDomainsChemistry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOLegacy-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklz4-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXMLParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexpat-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersAMR-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXML-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkParallelCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersFlowPaths-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeneric-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersHyperTree-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersImaging-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersModeling-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersParallel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersParallelImaging-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersPoints-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersProgrammable-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSMP-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSelection-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersTexture-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersTopology-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersVerdict-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkverdict-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkGeovisCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkmetaio-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkjpeg-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkpng-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtktiff-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisLayout-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionStyle-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionWidgets-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingAnnotation-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingVolume-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkproj4-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOAMR-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5_hl-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOEnSight-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExodus-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexoIIc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkNetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExport-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingGL2PS-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContextOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkgl2ps-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklibharu-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExportOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLabel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOImport-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOInfovis-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklibxml2-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOLSDyna-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOMINC-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOMovie-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkoggtheora-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIONetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtknetcdf_c++-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOPLY-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOParallel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkjsoncpp-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOParallelXML-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOSQL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtksqlite-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOTecplotTable-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOVideo-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingMath-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingMorphological-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingStatistics-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingStencil-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLIC-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLOD-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingVolumeOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsContext2D-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsInfovis-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_common_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_octree_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_io_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_sample_consensus_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_filters_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_features_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_kdtree_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_search_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\lib\\pcl_registration_release.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersAMR-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOExport-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklibharu-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingGL2PS-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContextOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkgl2ps-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersParallel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexoIIc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIONetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtknetcdf_c++-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkNetCDF-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5_hl-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkhdf5-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkParallelCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 13,
+				"fragment" : "vfw32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOLegacy-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingOpenGL-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 14,
+				"fragment" : "glu32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 14,
+				"fragment" : "opengl32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkChartsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingContext2D-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersImaging-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisLayout-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInfovisCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkViewsCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionWidgets-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersModeling-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingHybrid-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOImage-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkDICOMParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkmetaio-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 15,
+				"fragment" : "comctl32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 15,
+				"fragment" : "wsock32.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkpng-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtktiff-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkjpeg-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkInteractionStyle-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersExtraction-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersStatistics-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingFourier-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkalglib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingAnnotation-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingVolume-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkImagingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXML-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOXMLParser-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkIOCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtklz4-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkexpat-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingLabel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingFreeType-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkRenderingCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonColor-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersSources-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersGeneral-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonComputationalGeometry-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkFiltersCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonExecutionModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonDataModel-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonTransforms-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMisc-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonMath-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonSystem-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkCommonCore-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtksys-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "ws2_32.lib",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "Psapi.lib",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkfreetype-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "\"D:\\Program Files\\PCL 1.8.1\\3rdParty\\VTK\\lib\\vtkzlib-8.0-gd.lib\"",
+				"role" : "libraries"
+			},
+			{
+				"fragment" : "kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "MultiviewGoICP",
+	"nameOnDisk" : "MultiviewGoICP.exe",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "multiview_robust_goicp.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "multiview_main.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "core/robust_goicp.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "core/jly_3ddt.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "core/matrix.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

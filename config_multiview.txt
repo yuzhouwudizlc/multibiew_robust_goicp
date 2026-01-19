@@ -1,0 +1,315 @@
+# 多视角 RobustGoICP 配准配置文件（全量可选项模板）
+# 说明：程序只会读取 “key = value” 形式的行；以 # 开头为注释。
+# 重要：这里只列出当前代码实际会解析并生效的所有键。
+#       其它自定义键会被忽略（不会报错），因此建议只用本文件内列出的键。
+
+# =====================================================================
+# [A] RobustGoICP 核心/收敛参数（影响 BnB 终止条件与能量函数）
+# =====================================================================
+
+# MSEThresh：收敛阈值（历史字段，RobustGoICP 内部用于 epsilon 终止条件的构造）
+# - 对 L2 模式：epsilon ~ MSEThresh * inlierNum
+# - 对 Welsch 模式：目前仍沿用该逻辑（你也可通过调大来更早停）
+MSEThresh = 0.001
+
+# welschSigma：Welsch 鲁棒损失的 sigma（只在 objectiveType/Welsch 生效）
+# - 越小越“鲁棒”（大残差更快饱和），但可能让不同位姿能量差异变小，影响搜索/判别
+welschSigma = 0.5
+
+# robust_useL2：兼容旧字段（在 RobustGoICP 内部控制 L2/Welsch）
+# - 0：Welsch
+# - 1：L2
+# 建议：以 objectiveType 为准；此项保留是为了兼容旧实验。
+#  robust_useL2 = 0
+
+# trimFraction：裁剪比例（0 表示不裁剪）
+# - 例如 0.2 表示只用“最小距离的 80% 点”参与能量（对 outlier 更稳，但也会改变阈值意义）
+trimFraction = 0.0
+
+# =====================================================================
+# [B] 目标函数类型（用于 multiview 的能量计算/选择）
+# =====================================================================
+
+# objectiveType：目标函数类型
+# - 0：L2（最快，且与经典 GoICP SSE 量纲一致）
+# - 1：Welsch（鲁棒，适合离群点较多）
+# - 2：TruncatedL2（截断 L2；可作为论文对比项）
+# 说明：
+# - 当 enableBnB=1 时，RobustGoICP 内部真正使用的目标函数由 objectiveType 决定。
+# - 不同 objectiveType 下的能量数值量纲/分布不同，不建议用能量直接“互相比较好坏”；本工程已改为用 DT 指标(inlier_ratio/inlier_rmse)做 warm vs BnB 选择。
+objectiveType = 1
+
+# truncatedL2_beta：TruncatedL2 的距离阈值 β（原始空间尺度；启用预处理时会随归一化尺度变化）
+# truncatedL2_cbar：TruncatedL2 的截断上限 c̄（无量纲）
+truncatedL2_beta = 0.05
+truncatedL2_cbar = 1.0
+
+# =====================================================================
+# [C] 点云预处理（强烈建议开启：统一尺度/避免体素崩溃/让阈值可解释）
+# =====================================================================
+
+# enablePreprocessing：是否启用预处理（归一化/中心化等）
+# - 0：关闭（阈值需要按原始单位重新调整，且更容易出现尺度问题）
+# - 1：开启（推荐）
+enablePreprocessing = 1
+
+# normalizeTargetScale：预处理后目标尺度（通常设 1.0，表示归一化到单位尺度）
+normalizeTargetScale = 1.0
+
+# =====================================================================
+# [D] 混合热启动（Warm Start）与搜索域收缩
+# =====================================================================
+
+# enableHybridWarmStart：是否启用混合热启动
+# - 0：关闭（BnB 可能非常慢，因为初始上界很差/剪枝弱）
+# - 1：开启（推荐）
+enableHybridWarmStart = 1
+
+# warmStartMethods：热启动方法位掩码（可组合）
+# - 1：FPFH + RANSAC + ICP（较稳但通常更慢，依赖 PCL）
+# - 2：DirectICP（最快，依赖 PCL；你的当前默认）
+# - 4：NDT + ICP（依赖 PCL）
+# - 8：GICP（依赖 PCL）
+# 示例：
+#   warmStartMethods = 2        # 仅 DirectICP（最快）
+#   warmStartMethods = 3        # 1+2：FPFH+RANSAC+ICP + DirectICP
+#   warmStartMethods = 15       # 全开：1+2+4+8
+warmStartMethods = 3
+
+# warmStartTransBoxRatio：热启动后，以点云 extent 为基准收缩平移搜索盒半宽（halfWidth = extent * ratio）
+# warmStartTransBoxMin：收缩后半宽的下限（避免收得过小导致错过真实解）
+warmStartTransBoxRatio = 0.2
+warmStartTransBoxMin = 0.1
+
+# =====================================================================
+# [E] 是否运行 BnB + 自适应触发（你论文/工程的关键提速策略）
+# =====================================================================
+
+# enableBnB：是否启用 BnB 全局搜索
+# - 0：只跑 warm-start，立刻出结果（最快，用于快速调参/先抛结果）
+# - 1：运行 RobustGoICP（BnB），但会先用 warm-start 作为外部 init 上界
+enableBnB = 1
+
+# enableAdaptiveBnBTrigger：自适应触发（仅在 enableBnB=1 时有意义）
+# - 1：当 warm-start 质量“足够好”时，直接跳过 BnB（速度极佳）
+# - 0：总是进入 BnB（更稳健但更慢）
+enableAdaptiveBnBTrigger = 1
+
+# bnbTriggerFitnessThresh：触发阈值（inlier 比例），范围 [0,1]
+# bnbTriggerRmseThresh：inlier 距离阈值 tau（同时也用于计算 inlierRMSE 的门限），单位为“预处理后的尺度”
+# 由于你启用了单位尺度归一化：默认 0.01 表示 1% 误差阈值，通常合理。
+bnbTriggerFitnessThresh = 0.8
+bnbTriggerRmseThresh = 0.01
+
+# =====================================================================
+# [F] 搜索空间（BnB 的旋转/平移搜索盒）
+# =====================================================================
+
+# rotWidth：旋转搜索宽度（弧度）
+# - 典型：pi（~180°）或 2*pi（全空间）
+rotWidth = 3.1415926536
+
+# transWidth：平移搜索宽度（预处理空间单位）
+# - 该值越大，BnB 越慢（LB 更难剪枝）
+# - 建议配合 warmStartTransBoxRatio/Min 收缩
+transWidth = 1.0
+
+# =====================================================================
+# [G] 预算控制（强烈建议以 timeLimitSec 为主，pop 为兜底）
+# =====================================================================
+
+# timeLimitSec：每对点云的时间上限（秒）
+# - 0：不限制
+timeLimitSec = 5
+
+# maxOuterPops：外层旋转 BnB 最大弹出次数
+# - 0：不限制
+maxOuterPops = 50
+
+# maxInnerPops：内层平移 BnB 最大弹出次数（每次 InnerBnB 调用）
+# - 0：不限制
+maxInnerPops = 50
+
+# =====================================================================
+# [G2] 快速失败检测（避免 BnB 搜索陷入死循环）
+# =====================================================================
+
+# quickFailurePopThreshold：快速失败的 pop 数阈值
+# - 当 nodesPopped > 此值时，检查是否应快速失败
+# - 默认 10000：大多数配准在 1000-5000 pops 内收敛，如果超过此值仍无改善，极可能是基本失配
+# - 调大此值可让搜索更长时间；调小可更快放弃
+quickFailurePopThreshold = 100
+
+# quickFailureLBThreshold：下界过松的阈值
+# - 当 parent.lb < 此值时，表示下界计算失败
+# - Welsch 能量通常 10-1000 范围，< 1.0 表示计算失败
+# - 默认 1.0：较为严格；可调大至 10.0 更宽松
+quickFailureLBThreshold = 1.0
+
+# quickFailureGapMultiplier：不可能收敛的判定
+# - 当 (optError - parent.lb) > multiplier * epsilon 时快速失败
+# - 默认 2.0：改善空间是收敛阈值的 2 倍以上，极不可能收敛
+# - 调小至 1.5 更激进；调大至 3.0 更宽松
+quickFailureGapMultiplier = 2.0
+
+# =====================================================================
+# [H] DT（Distance Transform）配置（速度/精度核心开关之一）
+# =====================================================================
+
+# dtSize：DT 网格大小（越大越精细但更慢/更占内存）
+# - 常见范围：150 ~ 400（取决于机器内存与点云规模）
+dtSize = 150
+
+# dtExpandFactor：DT 包围盒扩展倍数（防止点落在网格外；过大也会更慢）
+dtExpandFactor = 2.0
+
+# =====================================================================
+# [I] 多视角策略/质量过滤
+# =====================================================================
+
+# useAccumulatedReference：是否使用“累积参考点云”做 target（多视角更稳，但 target 会增长）
+# - 0：每次只用固定参考视角
+# - 1：累积（本工程会对累积云强制做下采样，避免无限增长）
+useAccumulatedReference = 1
+
+# accumulateVoxelSize：累积点云下采样体素（0 表示只用自适应体素）
+# - 你当前 0.01 合理（单位：预处理后的尺度）
+accumulateVoxelSize = 0.01
+
+# minFitnessThreshold：最小接受 fitness（用于 valid 判定/跳过坏配准）
+# - 当前 fitness 定义为：阈值 tau 内匹配成功点比例（inlier_ratio = inlier_k / N），范围 [0,1]
+minFitnessThreshold = 0.3
+
+# maxRotationDegrees：最大允许旋转角度（度）
+maxRotationDegrees = 90.0
+
+# skipBadRegistration：是否跳过质量差的配准
+# - 0：不跳过（便于完整输出/调试）
+# - 1：跳过（更稳，避免坏对齐污染累积参考）
+skipBadRegistration = 1
+
+# =====================================================================
+# [I-2] 失败恢复策略（借鉴 Open3D 多策略方案，提升鲁棒性）
+# =====================================================================
+
+# retryFitnessThreshold：低于此阈值触发多策略重试
+# - 默认 0.5：当 fitness < 0.5 时自动尝试恢复策略
+retryFitnessThreshold = 0.5
+
+# accumulateMinFitness：低于此阈值的配准结果不加入累积云（防止错误传播）
+# - 默认 0.4：即使配准"成功"，但质量不够好也不会污染累积参考
+accumulateMinFitness = 0.4
+
+# accumulateMaxAngle：超过此角度的配准结果不加入累积云
+# - 默认 90.0：旋转角度超过 90° 可能是翻转错误
+accumulateMaxAngle = 90.0
+
+# enablePrevFrameFallback：启用"配准到前一帧"恢复策略
+# - 当配准到累积云失败时，尝试只配准到前一帧
+# - 1：启用（推荐）
+# - 0：禁用
+enablePrevFrameFallback = 1
+
+# =====================================================================
+# [I-3] 后端优化（Pose Graph Optimization）
+# =====================================================================
+
+# enablePoseGraphOptimization：启用后端全局优化
+# - 1：启用（推荐）- 在顺序配准后进行全局位姿优化
+# - 0：禁用
+enablePoseGraphOptimization = 1
+
+# =====================================================================
+# [J] 逐步输出合并结果（用于检查 0-1、0-1-2 是否正确）
+# =====================================================================
+
+# saveStepMergedCloud：每次“成功加入累积云”后，保存一次合并点云
+# - 文件名格式：multiview_output/merged_0-1-2.txt
+# - 注意：该输出会额外写盘，开启后会变慢（但非常利于调试）
+saveStepMergedCloud = 0
+
+# stepMergedVoxelSize：逐步合并云的体素下采样（原始坐标系）
+# - 0：不下采样（最真实，但文件可能很大）
+# - 建议：0.005 ~ 0.02（取决于你的数据单位）
+stepMergedVoxelSize = 0
+
+# pgoMaxIterations：PGO 最大迭代次数
+pgoMaxIterations = 1000
+
+# pgoConvergenceThreshold：PGO 收敛阈值
+pgoConvergenceThreshold = 1e-6
+
+# =====================================================================
+# [I-4] Fitness 指标对齐（与 Open3D/test.py 一致）
+# =====================================================================
+
+# fitnessTauMultiplier：计算 fitness 时的阈值倍数
+# - tau = fitnessVoxelSize * fitnessTauMultiplier
+# - 默认 2.5：与 Open3D 的 distance_threshold = voxel_size * 2.5 一致
+fitnessTauMultiplier = 2.5
+
+# fitnessVoxelSize：用于计算 tau 的体素大小
+# - 在归一化空间中，0.01 表示 1% 的尺度
+fitnessVoxelSize = 0.01
+
+# =====================================================================
+# [I-5] 预处理边界裕量（防止点被切掉）
+# =====================================================================
+
+# preprocessScaleMargin：归一化时的尺度裕量
+# - 默认 1.1：添加 10% 边界裕量，防止边缘点被切掉
+# - 如果发现点云边缘被截断，可以增大此值（如 1.2）
+preprocessScaleMargin = 1.5
+
+# =====================================================================
+# [I-6] 多种子方向性 BnB
+# =====================================================================
+
+# enableMultiSeedBnB：启用多种子 BnB（替代全空间搜索）
+# - 1：启用 - 用多个离散旋转种子（0°, ±45°, ±90°）分别执行约束BnB
+# - 0：禁用
+enableMultiSeedBnB = 0
+
+# multiSeedRotWidth：每个种子的旋转搜索宽度（弧度）
+# - 默认 0.5：约 ±30° 范围
+multiSeedRotWidth = 0.5
+
+# =====================================================================
+# [J] 输出控制
+# =====================================================================
+
+# outputDir：输出目录（相对路径或绝对路径）
+outputDir = ./multiview_output
+
+# saveIntermediateResults：是否保存中间结果
+# - 1：保存（推荐用于论文截图/分析）
+# - 0：不保存（强烈推荐用于提速：会关闭 RobustGoICP 的 checkpoint/current_points/progress 等大量写盘输出，Windows 下通常是主要耗时来源）
+saveIntermediateResults = 0
+
+# verbose：详细输出
+# - 0：安静模式（推荐日常跑批）
+# - 1：输出更多调试信息（可能影响速度/日志很大）
+verbose = 0
+
+# =====================================================================
+# [K] 最终 merged_cloud 输出控制（解决“边缘被切成弧形”）
+# =====================================================================
+
+# finalMergedVoxelSize：最终 merged_cloud 的体素下采样（原始坐标系）
+# - 0：不下采样
+# - 0.01：示例（你的 main 之前是写死 0.01）
+finalMergedVoxelSize = 0.01
+
+# finalMergedRemoveOutliers：最终 merged_cloud 是否做离群点过滤
+# - 1：会更干净，但非常容易把边界稀疏区域误删（你看到的“弧形切边”基本就是这个导致）
+# - 0：保留完整边界（推荐先用 0 验证拼接几何是否正确）
+finalMergedRemoveOutliers = 0
+
+# 以下两个参数仅在 finalMergedRemoveOutliers=1 时生效
+finalOutlierNbNeighbors = 20
+finalOutlierStdRatio = 2.0
+
+# saveTransformedViewClouds：保存每个 view 在“原始坐标系变换后”的点云
+# - 文件：multiview_output/view_000_transformed.txt ...
+# - 作用：判断单帧矩形是否被“切掉”（如果单帧仍是矩形但 merged 变圆角，那就是位姿叠加误差，不是删点）
+saveTransformedViewClouds = 0

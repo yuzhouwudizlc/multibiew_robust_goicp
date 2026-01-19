@@ -1,0 +1,20 @@
+========================================
+Multi-view Registration Quality Report
+========================================
+
+--- Summary ---
+Total views: 7
+Valid views: 6
+Average error: 62.1566
+Average fitness: 0.909401
+Total time: 82.73s
+Quality score: 88.3272/100
+
+--- Per-view Details ---
+View 0: [OK] error=0 fitness=1 angle=0deg time=0s warmStart=Reference
+View 1: [OK] error=36.6097 fitness=0.876946 angle=8.41064deg time=17.955s warmStart=DirectICP
+View 2: [OK] error=46.5351 fitness=0.898078 angle=17.9009deg time=19.049s warmStart=FPFH+RANSAC+ICP
+View 3: [OK] error=113.738 fitness=0.904395 angle=30.0904deg time=15.355s warmStart=FPFH+RANSAC+ICP
+View 4: [FAIL] error=916.283 fitness=0.65987 angle=92.197deg time=21.004s warmStart=FPFH+RANSAC+ICP
+View 5: [OK] error=151.586 fitness=0.847713 angle=34.7424deg time=12.406s warmStart=DirectICP
+View 6: [OK] error=24.4708 fitness=0.929277 angle=4.18601deg time=17.965s warmStart=DirectICP
